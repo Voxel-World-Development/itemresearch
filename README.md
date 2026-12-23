@@ -110,6 +110,16 @@ Applicable material adapted from Researcher retains the MIT License.
 
 See [LICENSE](LICENSE) and the [LICENSES](LICENSES/) directory for further information.
 
+## Preservation and citation
+
+Item Research is preserved through Software Heritage and Zenodo.
+
+- [Software Heritage — initial archived source revision](https://archive.softwareheritage.org/swh:1:rev:56a800fcd3c47be15fa520cdb2314663c5a5ef69/)
+- [Zenodo — version 1.0.0](https://doi.org/10.5281/zenodo.25583117)
+- [Zenodo — all preserved versions](https://doi.org/10.5281/zenodo.25583116)
+
+These records preserve developmental states of Item Research independently of its continuing development on GitHub.
+
 ## Repository
 
 https://github.com/Voxel-World-Development/itemresearch

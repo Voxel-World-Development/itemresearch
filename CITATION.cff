@@ -5,6 +5,12 @@ type: software
 authors:
   - name: "Voxel World Development"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25583117"
+    description: "Version 1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25583116"
+    description: "All preserved versions"
   - type: url
     value: "https://github.com/Voxel-World-Development/itemresearch"
 repository-code: "https://github.com/Voxel-World-Development/itemresearch"
