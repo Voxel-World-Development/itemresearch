@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Citation information is provided for scholarly and historical reference. Attribution is not required beyond applicable licensing terms."
+title: "Item Research"
+type: software
+authors:
+  - name: "Voxel World Development"
+identifiers:
+  - type: url
+    value: "https://github.com/Voxel-World-Development/itemresearch"
+repository-code: "https://github.com/Voxel-World-Development/itemresearch"
+abstract: "A progressive item research and creative reproducibility system for voxel worlds, adapting EmptyStar's Researcher methodology to Minecraft."
+version: "1.0.0"
+license:
+  - CC0-1.0
+  - MIT
+keywords:
+  - voxel worlds
+  - Minecraft
+  - Fabric
+  - Luanti
+  - item research
+  - creative reproducibility
+  - game modification
+  - software preservation
+references:
+  - type: software
+    title: "Researcher"
+    authors:
+      - name: "EmptyStar"
+    repository-code: "https://github.com/EmptyStar/researcher"
+    license: MIT

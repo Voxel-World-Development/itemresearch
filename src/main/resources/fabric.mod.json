@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "itemresearch",
+  "version": "${version}",
+  "name": "Item Research",
+  "description": "Item research and creative reproducibility in voxel worlds.",
+  "authors": [
+    "Voxel World Development"
+  ],
+  "contact": {
+    "homepage": "https://github.com/Voxel-World-Development/itemresearch",
+    "sources": "https://github.com/Voxel-World-Development/itemresearch",
+    "issues": "https://github.com/Voxel-World-Development/itemresearch/issues"
+  },
+  "license": "MIT AND CC0-1.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.thunderbirdkwan.itemresearch.ItemResearch"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
